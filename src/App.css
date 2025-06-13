@@ -25,3 +25,15 @@
   font-weight: bold;
   text-align: center;
 }
+
+.stopwatch-container{
+  font-size: 2rem;  
+}
+
+.button{
+  height: 100px;
+  width: 100px;
+  margin: 10px;
+  border-radius: 5px;
+  justify-content: center;
+}
